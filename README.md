@@ -24,6 +24,10 @@ are minor between the two databases.
 
 ## Usage
 
+Easiest way to run this script is with `uv`; if you would
+rather avoid `uv`, install dependencies with `requirements.txt`
+and replace all instances of `uv run` with `python`.
+
 ```bash
 # Just a password, no keyfile
 uv run main.py /path/to/database /path/to/conflict_database
